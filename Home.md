@@ -18,7 +18,7 @@ By default the _blu_us_m4_ucp.hpp_ loadout is being used. If we wanted to use th
     //BLUFOR FACTION (blu_f):
     //#include "Loadouts\blu_us_m4_ucp.hpp"            // US: M4 - Gray/Green
     // #include "Loadouts\blu_us_m4_ocp.hpp"         // US: M4 - Tan
-    #include "Loadouts\blu_brit_l85_mtp.hpp"      // British: L86 - Multi-Terrain Pattern
+    **#include "Loadouts\blu_brit_l85_mtp.hpp"      // British: L86 - Multi-Terrain Pattern**
     // #include "Loadouts\blu_ger_g36_fleck.hpp"     // German: G36 - Flecktarn Camo
     
 
