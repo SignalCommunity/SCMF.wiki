@@ -5,7 +5,7 @@ Here you mission makers will find pertinent information to get you started with 
 # Loadouts
 
 The way unit loadouts work has changed slightly from previous framework versions. Before you had 3 .hpp files: one for Blufor, Opfor and Indfor. Now inside the _Loadouts_ folder are several default unit loadouts. These can be freely edited, or you can create your own loadout by copying one and renaming it.
-To select which loadout is going to be used in the mission, first open the CfgLoadouts.hpp. Lets assume Blufor is the player faction. The following lines are what we are concerned with. 
+To select which loadout is going to be used in the mission, first open the CfgLoadouts.hpp. Lets assume that Blufor is the player faction. The following lines are what we are concerned with. 
 
     //BLUFOR FACTION (blu_f):
     #include "Loadouts\blu_us_m4_ucp.hpp"            // US: M4 - Gray/Green
@@ -18,7 +18,12 @@ By default the _blu_us_m4_ucp.hpp_ loadout is being used. If we wanted to use th
     //BLUFOR FACTION (blu_f):
     //#include "Loadouts\blu_us_m4_ucp.hpp"            // US: M4 - Gray/Green
     // #include "Loadouts\blu_us_m4_ocp.hpp"         // US: M4 - Tan
-    **#include "Loadouts\blu_brit_l85_mtp.hpp"      // British: L86 - Multi-Terrain Pattern**
+    #include "Loadouts\blu_brit_l85_mtp.hpp"      // British: L86 - Multi-Terrain Pattern 
     // #include "Loadouts\blu_ger_g36_fleck.hpp"     // German: G36 - Flecktarn Camo
+
+If you have created a custom loadout (lets call it Custom_Loadout.hpp), you would simply include the following line, and ensure that all the other loadouts are commented out.
+
+    //BLUFOR FACTION (blu_f):
+    #include "Loadouts\Custom_Loadout.hpp"   
     
 
