@@ -1,7 +1,7 @@
 # SCMF Wiki General Information
 
 Here you mission makers will find pertinent information to get you started with working in SCMF.
----
+
 # Loadouts
 
 The way unit loadouts work has changed slightly from previous framework versions. Before you had 3 .hpp files: one for Blufor, Opfor and Indfor. Now inside the _Loadouts_ folder are several default unit loadouts. These can be freely edited, or you can create your own loadout by copying one and renaming it.
@@ -25,5 +25,10 @@ If you have created a custom loadout (lets call it Custom_Loadout.hpp), you woul
 
     //BLUFOR FACTION (blu_f):
     #include "Loadouts\Custom_Loadout.hpp"   
+
+# Briefings
+
+The method for creating missions briefings has been changed for convenience. Now all you have to do is open your mission in the editor, click the POTATO tab at the top, and select the _Mission Briefings_ option. 
     
+![Mission Briefings](http://i.imgur.com/mYHLMMX.png)
 
