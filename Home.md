@@ -29,6 +29,21 @@ If you have created a custom loadout (lets call it Custom_Loadout.hpp), you woul
 # Briefings
 
 The method for creating missions briefings has been changed for convenience. Now all you have to do is open your mission in the editor, click the POTATO tab at the top, and select the _Mission Briefings_ option. 
+A window will pop up which will have text boxes for Situation, Mission and Administration, for each faction.
     
-![Mission Briefings](http://i.imgur.com/mYHLMMX.png)
+_Briefings tab_: http://i.imgur.com/mYHLMMX.png 
+
+This is the information that should go under each heading.
+
+**Situation**
+
+Some background information on the mission. Keep it brief if at all possible. No mission critical information should be included here.
+
+**Mission**
+
+The objectives of the mission e.g _Secure Gorka then destroy the radar dish_.
+
+**Administration**
+
+Any information the logged in Admin need to be aware of, any logistical information, or any mission rules (e.g do not use enemy vehicles) go here.
 
